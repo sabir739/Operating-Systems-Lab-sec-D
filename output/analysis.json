@@ -1,0 +1,308 @@
+{
+  "scheduling": {
+    "FCFS": {
+      "processes": [
+        {
+          "pid": "P1",
+          "start": 0,
+          "completion": 7,
+          "waiting": 0,
+          "turnaround": 7
+        },
+        {
+          "pid": "P2",
+          "start": 7,
+          "completion": 11,
+          "waiting": 5,
+          "turnaround": 9
+        },
+        {
+          "pid": "P3",
+          "start": 11,
+          "completion": 12,
+          "waiting": 7,
+          "turnaround": 8
+        },
+        {
+          "pid": "P4",
+          "start": 12,
+          "completion": 16,
+          "waiting": 7,
+          "turnaround": 11
+        }
+      ],
+      "average_waiting": 4.75,
+      "average_turnaround": 8.75,
+      "makespan": 16
+    },
+    "SJF": {
+      "processes": [
+        {
+          "pid": "P1",
+          "start": 0,
+          "completion": 7,
+          "waiting": 0,
+          "turnaround": 7
+        },
+        {
+          "pid": "P3",
+          "start": 7,
+          "completion": 8,
+          "waiting": 3,
+          "turnaround": 4
+        },
+        {
+          "pid": "P2",
+          "start": 8,
+          "completion": 12,
+          "waiting": 6,
+          "turnaround": 10
+        },
+        {
+          "pid": "P4",
+          "start": 12,
+          "completion": 16,
+          "waiting": 7,
+          "turnaround": 11
+        }
+      ],
+      "average_waiting": 4.0,
+      "average_turnaround": 8.0,
+      "makespan": 16
+    },
+    "Round Robin": {
+      "processes": [
+        {
+          "pid": "P1",
+          "start": 0,
+          "completion": 16,
+          "waiting": 9,
+          "turnaround": 16
+        },
+        {
+          "pid": "P2",
+          "start": 2,
+          "completion": 9,
+          "waiting": 3,
+          "turnaround": 7
+        },
+        {
+          "pid": "P3",
+          "start": 6,
+          "completion": 7,
+          "waiting": 2,
+          "turnaround": 3
+        },
+        {
+          "pid": "P4",
+          "start": 9,
+          "completion": 15,
+          "waiting": 6,
+          "turnaround": 10
+        }
+      ],
+      "average_waiting": 5.0,
+      "average_turnaround": 9.0,
+      "makespan": 16
+    }
+  },
+  "memory": {
+    "first": {
+      "strategy": "first",
+      "allocations": [
+        {
+          "request": 1,
+          "size": 212,
+          "block": 2,
+          "status": "Allocated"
+        },
+        {
+          "request": 2,
+          "size": 417,
+          "block": 5,
+          "status": "Allocated"
+        },
+        {
+          "request": 3,
+          "size": 112,
+          "block": 2,
+          "status": "Allocated"
+        },
+        {
+          "request": 4,
+          "size": 426,
+          "block": null,
+          "status": "Not allocated"
+        }
+      ],
+      "remaining_blocks": [
+        100,
+        176,
+        200,
+        300,
+        183
+      ],
+      "allocated": 3,
+      "failed": 1
+    },
+    "best": {
+      "strategy": "best",
+      "allocations": [
+        {
+          "request": 1,
+          "size": 212,
+          "block": 4,
+          "status": "Allocated"
+        },
+        {
+          "request": 2,
+          "size": 417,
+          "block": 2,
+          "status": "Allocated"
+        },
+        {
+          "request": 3,
+          "size": 112,
+          "block": 3,
+          "status": "Allocated"
+        },
+        {
+          "request": 4,
+          "size": 426,
+          "block": 5,
+          "status": "Allocated"
+        }
+      ],
+      "remaining_blocks": [
+        100,
+        83,
+        88,
+        88,
+        174
+      ],
+      "allocated": 4,
+      "failed": 0
+    },
+    "worst": {
+      "strategy": "worst",
+      "allocations": [
+        {
+          "request": 1,
+          "size": 212,
+          "block": 5,
+          "status": "Allocated"
+        },
+        {
+          "request": 2,
+          "size": 417,
+          "block": 2,
+          "status": "Allocated"
+        },
+        {
+          "request": 3,
+          "size": 112,
+          "block": 5,
+          "status": "Allocated"
+        },
+        {
+          "request": 4,
+          "size": 426,
+          "block": null,
+          "status": "Not allocated"
+        }
+      ],
+      "remaining_blocks": [
+        100,
+        83,
+        200,
+        300,
+        276
+      ],
+      "allocated": 3,
+      "failed": 1
+    }
+  },
+  "deadlock": {
+    "safe": true,
+    "safe_sequence": [
+      "P1",
+      "P3",
+      "P4",
+      "P0",
+      "P2"
+    ],
+    "need": [
+      [
+        7,
+        4,
+        3
+      ],
+      [
+        1,
+        2,
+        2
+      ],
+      [
+        6,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        1
+      ],
+      [
+        4,
+        3,
+        1
+      ]
+    ],
+    "unfinished": []
+  },
+  "disk": {
+    "FCFS": {
+      "algorithm": "FCFS",
+      "order": [
+        98,
+        183,
+        37,
+        122,
+        14,
+        124,
+        65,
+        67
+      ],
+      "total_movement": 640
+    },
+    "SSTF": {
+      "algorithm": "SSTF",
+      "order": [
+        65,
+        67,
+        37,
+        14,
+        98,
+        122,
+        124,
+        183
+      ],
+      "total_movement": 236
+    },
+    "SCAN": {
+      "algorithm": "SCAN",
+      "order": [
+        65,
+        67,
+        98,
+        122,
+        124,
+        183,
+        199,
+        37,
+        14
+      ],
+      "total_movement": 331
+    }
+  }
+}

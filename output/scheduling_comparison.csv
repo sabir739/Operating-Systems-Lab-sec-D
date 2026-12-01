@@ -1,0 +1,4 @@
+algorithm,average_waiting,average_turnaround,makespan
+FCFS,4.75,8.75,16
+SJF,4.0,8.0,16
+Round Robin,5.0,9.0,16

@@ -1,0 +1,4 @@
+2026-12-01 04:03:22,846 | INFO | Failed to extract font properties from /usr/share/fonts/truetype/noto/NotoColorEmoji.ttf: Can not load face (unknown file format; error code 0x2)
+2026-12-01 04:03:22,974 | INFO | Failed to extract font properties from /usr/share/fonts/opentype/cantarell/Cantarell-VF.otf: Can not load face (SFNT font table missing; error code 0x8e)
+2026-12-01 04:03:23,577 | INFO | generated new fontManager
+2026-12-01 04:03:24,030 | INFO | Completed full analysis run.
